@@ -1,0 +1,820 @@
+/* =========================== GOOGLE FONT & RESET=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #050505;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background: rgba(5, 5, 5, 0.85);
+  backdrop-filter: blur(12px);
+}
+
+.navbar {
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #fff;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 40px;
+}
+
+.nav-menu a {
+  color: #ffffff;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav-menu a:hover {
+  color: #8b5cf6;
+}
+
+.btn-contact {
+  background: #7c3aed;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 999px;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.btn-contact:hover {
+  background: #9d4edd;
+}
+
+/* ===========================
+   HAMBURGER
+=========================== */
+
+#menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+  color: white;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+
+  position: absolute;
+
+  width: 650px;
+
+  height: 650px;
+
+  background: #7c3aed;
+
+  border-radius: 50%;
+
+  filter: blur(180px);
+
+  right: -250px;
+
+  top: -150px;
+
+  opacity: 0.35;
+}
+
+.hero-container {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 80px;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-content h1 {
+  font-size: 72px;
+
+  line-height: 1.1;
+
+  margin-bottom: 25px;
+
+  font-weight: 700;
+}
+
+.hero-content span {
+  color: #9d4edd;
+}
+
+.hero-content p {
+  color: #cfcfcf;
+
+  font-size: 18px;
+
+  line-height: 1.8;
+
+  margin-bottom: 40px;
+
+  max-width: 550px;
+}
+
+.btn-hero {
+  display: inline-block;
+
+  background: #7c3aed;
+
+  color: white;
+
+  padding: 18px 36px;
+
+  border-radius: 50px;
+
+  transition: 0.3s;
+
+  font-weight: 600;
+}
+
+.btn-hero:hover {
+  background: #9d4edd;
+}
+
+.hero-image {
+  flex: 1;
+
+  display: flex;
+
+  justify-content: center;
+}
+
+.hero-image img {
+  width: 100%;
+
+  max-width: 520px;
+} /* ===========================
+   SECTION TITLE
+=========================== */
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.section-heading h2 {
+  font-size: 48px;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.section-heading p {
+  max-width: 650px;
+  margin: auto;
+  color: #b8b8b8;
+  line-height: 1.8;
+}
+
+/* ===========================
+   ABOUT
+=========================== */
+
+.about {
+  padding: 120px 0;
+}
+
+.about .section-heading {
+  margin-bottom: 40px;
+}
+
+/* ===========================
+   SERVICES
+=========================== */
+
+.services {
+  padding: 120px 0;
+}
+
+.services-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 30px;
+}
+
+.service-card {
+  background: #111111;
+
+  padding: 40px 30px;
+
+  border-radius: 20px;
+
+  transition: 0.35s;
+
+  border: 1px solid transparent;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+
+  border-color: #7c3aed;
+
+  box-shadow: 0 0 35px rgba(124, 58, 237, 0.25);
+}
+
+.service-card i {
+  font-size: 40px;
+
+  color: #8b5cf6;
+
+  margin-bottom: 30px;
+}
+
+.service-card h3 {
+  font-size: 24px;
+
+  margin-bottom: 18px;
+}
+
+.service-card p {
+  color: #bfbfbf;
+
+  line-height: 1.8;
+
+  font-size: 15px;
+}
+/* ===========================
+   OUR WORK
+=========================== */
+
+.work {
+  padding: 120px 0;
+}
+
+.work-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 30px;
+}
+
+.work-card {
+  background: #111;
+
+  border-radius: 22px;
+
+  overflow: hidden;
+
+  transition: 0.35s;
+
+  cursor: pointer;
+}
+
+.work-card:hover {
+  transform: translateY(-10px);
+
+  box-shadow: 0 20px 40px rgba(124, 58, 237, 0.25);
+}
+
+.work-card img {
+  width: 100%;
+
+  display: block;
+
+  aspect-ratio: 16/10;
+
+  object-fit: cover;
+}
+
+.work-card h3 {
+  padding: 25px;
+
+  text-align: center;
+
+  font-size: 22px;
+}
+/* ===========================
+   TEAM
+=========================== */
+
+.team {
+  padding: 120px 0;
+}
+
+.team-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 30px;
+}
+
+.team-card {
+  background: #111;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  transition: 0.35s;
+
+  text-align: center;
+}
+
+.team-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 20px 40px rgba(124, 58, 237, 0.25);
+}
+
+.team-card img {
+  width: 100%;
+
+  aspect-ratio: 1;
+
+  object-fit: cover;
+}
+
+.team-card h3 {
+  margin-top: 20px;
+
+  font-size: 22px;
+}
+
+.team-card span {
+  display: block;
+
+  margin: 10px 0 25px;
+
+  color: #8b8b8b;
+}
+/* ===========================
+   CONTACT
+=========================== */
+
+.contact {
+  padding: 120px 0;
+}
+
+.contact-form {
+  max-width: 700px;
+
+  margin: auto;
+}
+
+.input-group {
+  margin-bottom: 25px;
+}
+
+.input-group label {
+  display: block;
+
+  margin-bottom: 12px;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+
+  padding: 18px;
+
+  border: none;
+
+  outline: none;
+
+  border-radius: 15px;
+
+  background: #111;
+
+  color: white;
+
+  font-size: 16px;
+}
+
+.input-group textarea {
+  resize: none;
+}
+
+.contact-form button {
+  width: 100%;
+
+  border: none;
+
+  cursor: pointer;
+
+  padding: 18px;
+
+  background: #7c3aed;
+
+  color: white;
+
+  border-radius: 50px;
+
+  font-size: 17px;
+
+  transition: 0.35s;
+}
+
+.contact-form button:hover {
+  background: #9d4edd;
+}
+/* ===========================
+   FOOTER
+=========================== */
+
+.footer {
+  padding: 40px 0;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+  text-align: center;
+}
+
+.footer p {
+  color: #888;
+}
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 991px) {
+  .hero-container {
+    flex-direction: column;
+
+    text-align: center;
+
+    gap: 60px;
+  }
+
+  .hero-content p {
+    margin: auto;
+    margin-bottom: 40px;
+  }
+
+  .hero-image img {
+    max-width: 420px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .work-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .navbar {
+    height: 75px;
+  }
+
+  .hamburger {
+    display: block;
+    z-index: 999;
+  }
+
+  .btn-contact {
+    display: none;
+  }
+
+  .nav-menu {
+    position: fixed;
+
+    top: 75px;
+
+    left: -100%;
+
+    width: 100%;
+
+    height: calc(100vh - 75px);
+
+    background: #050505;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 35px;
+
+    transition: 0.35s;
+  }
+  #menu-toggle:checked ~ .nav-menu {
+    left: 0;
+  }
+
+  .hero {
+    padding-top: 120px;
+  }
+
+  .hero-content h1 {
+    font-size: 52px;
+  }
+
+  .hero-content p {
+    font-size: 17px;
+  }
+
+  .hero-image img {
+    max-width: 320px;
+  }
+
+  .section-heading h2 {
+    font-size: 36px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .work-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .container {
+    width: 92%;
+  }
+
+  .logo {
+    font-size: 28px;
+  }
+
+  .hero {
+    min-height: auto;
+
+    padding: 130px 0 80px;
+  }
+
+  .hero-content h1 {
+    font-size: 46px;
+
+    line-height: 1.2;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+  }
+
+  .btn-hero {
+    width: 100%;
+
+    text-align: center;
+  }
+
+  .hero-image img {
+    width: 280px;
+
+    margin: auto;
+  }
+
+  .section-heading h2 {
+    font-size: 32px;
+  }
+
+  .section-heading p {
+    font-size: 15px;
+  }
+
+  .service-card {
+    padding: 30px 25px;
+  }
+  .service-card {
+    text-align: center;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form button {
+    width: 100%;
+  }
+}
+/* ===========================
+   FINISHING
+=========================== */
+
+/* Smooth Hover */
+
+.btn-contact,
+.btn-hero,
+.service-card,
+.work-card,
+.team-card,
+.contact-form button {
+  transition: 0.3s ease;
+}
+
+/* Hover Button */
+
+.btn-contact:hover,
+.btn-hero:hover,
+.contact-form button:hover {
+  transform: translateY(-3px);
+}
+
+/* Hover Card */
+
+.service-card:hover,
+.work-card:hover,
+.team-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Section */
+
+section {
+  padding: 100px 0;
+}
+
+/* Image */
+
+img {
+  max-width: 100%;
+
+  display: block;
+}
+
+/* Heading */
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+}
+
+/* Paragraph */
+
+p {
+  line-height: 1.8;
+}
+/* =================================
+   17. SMALL IMPROVEMENTS
+================================= */
+
+/* Hero */
+
+.hero-content {
+  animation: fadeIn 0.8s ease;
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Button */
+
+.btn-contact,
+.btn-hero {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Card */
+
+.service-card,
+.work-card,
+.team-card {
+  overflow: hidden;
+}
+
+/* Contact */
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border: 1px solid #7c3aed;
+}
+
+/* Navbar */
+
+.nav-menu a {
+  position: relative;
+}
+
+.nav-menu a::after {
+  content: '';
+
+  position: absolute;
+
+  left: 0;
+
+  bottom: -6px;
+
+  width: 0;
+
+  height: 2px;
+
+  background: #7c3aed;
+
+  transition: 0.3s;
+}
+
+.nav-menu a:hover::after {
+  width: 100%;
+}
+
+/* Animation */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+/* Image */
+
+.hero-image img {
+  max-width: 500px;
+}
+
+.work-card img {
+  width: 100%;
+
+  border-radius: 15px;
+}
+
+.team-card img {
+  width: 180px;
+
+  height: 180px;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  margin: 30px auto 20px;
+}
